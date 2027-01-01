@@ -24,38 +24,20 @@ Node.js, Express, MongoDB (Mongoose), Zod for validation, and JWT for sign-in.
 
 You need Node.js 20 or later. This starts the API with a temporary in-memory database.
 
-```bash
-cd backend
-npm install
-npm run dev:memory
-```
-
-To use a real database (MongoDB Atlas or a replica set, because the API uses transactions):
-
-```bash
-cp .env.example .env  
-npm run dev
-```
-
-## Test it
-
-```bash
-npm test
-```
 
 The tests call the API against an in-memory database.
 
 ## Code layout
 
 | Folder | Contents |
-|---|---|
-| `src/routes`, `src/controllers` | HTTP endpoints |
-| `src/services` | Business logic |
-| `src/models` | Database schemas |
-| `src/middleware` | Sign-in checks, validation and error handling |
-| `src/jobs` | Hourly check for overdue clients |
-| `test` | API tests |
 
+ `src/routes`, `src/controllers`, HTTP endpoints 
+ `src/services`, Business logic 
+`src/models`, Database schemas 
+`src/middleware` , Sign-in checks, validation and error handling 
+`src/jobs` , Hourly check for overdue clients 
+`test`,  API tests 
 
+## Eyerusalem's Contribution
 
-
+Database models (`src/models`), middleware (`src/middleware`), the scheduled job that checks for overdue clients (`src/jobs`), and shared utilities (`src/utils`) 
